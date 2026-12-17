@@ -152,11 +152,17 @@
           <span class="section-kicker">LICH / INTELLIGENCE</span>
           <h2>LICH <span class="gradient-text">AI</span></h2>
           <p data-i18n="aiCopy">مساعدك الذكي — اسأل عن أي موضوع، أو استكشف المعلومات العامة المتاحة عن LICH.</p>
+          <div class="ai-character" id="aiCharacter" data-state="idle">
+            <div class="character-aura"></div>
+            <div class="character-frame"><img src="assets/lich-ai-avatar.jpg" alt="LICH AI — الشخصية البشرية بقناع LICH"></div>
+            <div class="character-scan" aria-hidden="true"></div>
+          </div>
+          <div class="character-state"><span class="pulse-dot"></span><span id="aiStateText" data-i18n="aiIdle">جاهز للتفاعل</span></div>
           <div class="ai-status"><span class="pulse-dot"></span><span data-i18n="aiStatus">واجهة المساعد جاهزة للربط</span></div>
         </div>
         <div class="chat-panel">
           <div class="chat-header"><div class="ai-avatar">L</div><div><strong>LICH AI</strong><small data-i18n="assistantLabel">المساعد الذكي</small></div><span class="online-indicator"></span></div>
-          <div id="chatMessages" class="chat-messages">
+          <div id="chatMessages" class="chat-messages" aria-live="polite">
             <div class="message assistant-message"><span data-i18n="welcomeAI">مرحبًا! أنا LICH AI. كيف أستطيع مساعدتك؟</span></div>
           </div>
           <form id="chatForm" class="chat-form">

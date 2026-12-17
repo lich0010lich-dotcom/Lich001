@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050711">
+  <meta name="description" content="LICH — Beyond the limits.">
+  <title>LICH | Beyond the limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="nebula nebula-one" aria-hidden="true"></div>
+  <div class="nebula nebula-two" aria-hidden="true"></div>
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" data-page="home" aria-label="LICH home">
+      <img class="brand-logo" src="assets/lich-logo.png" alt="LICH logo"><span class="brand-name">LICH</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-page="home" data-i18n="navHome">الرئيسية</button>
+      <button class="nav-link" data-page="about" data-i18n="navAbout">من نحن</button>
+      <button class="nav-link" data-page="vision" data-i18n="navVision">رؤيتنا</button>
+      <button class="nav-link" data-page="experience" data-i18n="navExperience">التجربة</button>
+      <button class="nav-link" data-page="ai" data-i18n="navAI">LICH AI</button>
+      <button class="nav-link" data-page="account" data-i18n="navAccount">الحساب</button>
+    </nav>
+    <div class="top-actions">
+      <button id="langToggle" class="language-btn" type="button" aria-label="Switch language">EN</button>
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="page-home" class="page active">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse-dot"></span><span data-i18n="eyebrow">نحو آفاق جديدة</span></div>
+        <h1 class="hero-title"><span class="title-line" data-i18n="heroLine1">تجاوز</span><span class="title-gradient" data-i18n="heroLine2">حدود الممكن</span></h1>
+        <p class="hero-copy" data-i18n="heroCopy">نؤمن أن الأفكار الكبيرة تبدأ بخطوة، وأن المستقبل مساحة مفتوحة للابتكار والاستكشاف.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" data-page="about"><span data-i18n="discover">اكتشف LICH</span><span class="arrow">↗</span></button>
+          <button class="ghost-btn" data-page="vision" data-i18n="ourVision">رؤيتنا</button>
+        </div>
+        <div class="hero-footnote"><span class="line"></span><span data-i18n="footnote">نصنع مساحة للأفكار كي تنمو</span></div>
+      </div>
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="core-glow"><div class="core-logo">L</div></div>
+        <span class="orbit-particle particle-a"></span><span class="orbit-particle particle-b"></span><span class="orbit-particle particle-c"></span>
+      </div>
+      <div class="scroll-hint"><span data-i18n="scroll">اكتشف المزيد</span><i></i></div>
+    </section>
+
+    <section id="page-about" class="page">
+      <div class="section-heading">
+        <span class="section-kicker" data-i18n="aboutKicker">الهوية</span>
+        <h2 data-i18n="aboutTitle">ما هي <span class="gradient-text">LICH</span>؟</h2>
+        <p data-i18n="aboutCopy">LICH مساحة تنطلق من الفضول، وتجمع بين الخيال والتفكير العملي لصناعة أفكار تنظر إلى المستقبل.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="card-index">01</span><div class="feature-icon">✧</div><h3 data-i18n="feature1Title">الابتكار</h3><p data-i18n="feature1Copy">نبحث عن طرق جديدة لرؤية التحديات وتحويلها إلى فرص للتعلم والتطوير.</p></article>
+        <article class="feature-card"><span class="card-index">02</span><div class="feature-icon">⌁</div><h3 data-i18n="feature2Title">التقنية</h3><p data-i18n="feature2Copy">نستكشف كيف يمكن للتقنية أن تجعل الحياة أكثر ترابطًا وذكاءً.</p></article>
+        <article class="feature-card"><span class="card-index">03</span><div class="feature-icon">◎</div><h3 data-i18n="feature3Title">المستقبل</h3><p data-i18n="feature3Copy">نؤمن بالتعلم المستمر وبناء أساس قوي للأفكار القادمة.</p></article>
+      </div>
+    </section>
+
+    <section id="page-vision" class="page">
+      <div class="vision-layout">
+        <div class="vision-copy">
+          <span class="section-kicker" data-i18n="visionKicker">ما الذي يدفعنا؟</span>
+          <h2 data-i18n="visionTitle">المستقبل لا ينتظر<br><span class="gradient-text">من يتخيله فقط.</span></h2>
+          <p data-i18n="visionCopy">رؤيتنا أن تكون LICH بيئة تشجع على المعرفة والتجربة والعمل الجماعي، حيث تتحول الأفكار إلى خطوات واضحة قابلة للتطوير.</p>
+          <div class="vision-statement"><span>“</span><strong data-i18n="visionQuote">عقولنا واحدة، والأفكار بالملايين.</strong></div>
+        </div>
+        <div class="vision-visual" aria-hidden="true"><div class="planet-ring ring-one"></div><div class="planet-ring ring-two"></div><div class="planet"></div><div class="planet-light"></div><span class="star-cross cross-one">✦</span><span class="star-cross cross-two">✧</span></div>
+      </div>
+    </section>
+
+    <section id="page-experience" class="page">
+      <div class="section-heading">
+        <span class="section-kicker" data-i18n="experienceKicker">اكتشف LICH</span>
+        <h2 data-i18n="experienceTitle">مساحات <span class="gradient-text">التجربة</span></h2>
+        <p data-i18n="experienceCopy">ثلاث مساحات للاستكشاف واللعب وتنشيط التفكير.</p>
+      </div>
+      <div class="feature-grid experience-grid">
+        <article class="feature-card experience-card"><span class="card-index">01</span><div class="feature-icon">◈</div><h3 data-i18n="digitalTitle">العالم الرقمي</h3><p data-i18n="digitalCopy">مساحة رقمية مفتوحة للاستكشاف والتفاعل.</p><button class="primary-btn card-action" type="button" data-page="digitalWorld" data-i18n="enterWorld">ادخل العالم ↗</button></article>
+        <article class="feature-card experience-card"><span class="card-index">02</span><div class="feature-icon">🎮</div><h3 data-i18n="gamesTitle">الألعاب</h3><p data-i18n="gamesCopy">مجموعة ألعاب متصفح متنوعة للمتعة والتحدي.</p><button class="primary-btn card-action" type="button" data-page="games" data-i18n="openGames">افتح الألعاب ↗</button></article>
+        <article class="feature-card experience-card"><span class="card-index">03</span><div class="feature-icon">✧</div><h3 data-i18n="mindTitle">تحديات العقل</h3><p data-i18n="mindCopy">ألغاز وتمارين تفكير تختبر سرعة الملاحظة.</p><button class="primary-btn card-action" type="button" data-page="mind" data-i18n="startChallenge">ابدأ التحدي ↗</button></article>
+      </div>
+    </section>
+
+    <section id="page-games" class="page">
+      <div class="section-heading">
+        <span class="section-kicker" data-i18n="gamesKicker">LICH / PLAY ZONE</span>
+        <h2 data-i18n="gamesPageTitle">منطقة <span class="gradient-text">الألعاب</span></h2>
+        <p data-i18n="gamesPageCopy">اختار النوع اللي تحبه، وهتفتح الألعاب على منصتها الأصلية.</p>
+      </div>
+      <div class="games-grid">
+        <a class="game-tile" href="https://poki.com/ar/racing" target="_blank" rel="noopener noreferrer"><span class="game-symbol">🏎️</span><strong data-i18n="racingGames">سباقات وسيارات</strong><small data-i18n="racingDesc">سرعة وتحديات قيادة</small><span class="game-play" data-i18n="playNow">العب الآن ↗</span></a>
+        <a class="game-tile" href="https://poki.com/ar/puzzle" target="_blank" rel="noopener noreferrer"><span class="game-symbol">🧩</span><strong data-i18n="puzzleGames">ألغاز وتركيب</strong><small data-i18n="puzzleDesc">حل المشكلات واكتشف الحل</small><span class="game-play" data-i18n="playNow">العب الآن ↗</span></a>
+        <a class="game-tile" href="https://poki.com/ar/sports" target="_blank" rel="noopener noreferrer"><span class="game-symbol">⚽</span><strong data-i18n="sportsGames">رياضة وكرة</strong><small data-i18n="sportsDesc">تحديات رياضية خفيفة</small><span class="game-play" data-i18n="playNow">العب الآن ↗</span></a>
+        <a class="game-tile" href="https://poki.com/ar/arcade" target="_blank" rel="noopener noreferrer"><span class="game-symbol">🕹️</span><strong data-i18n="arcadeGames">أركيد ومهارة</strong><small data-i18n="arcadeDesc">مراحل سريعة ورد فعل</small><span class="game-play" data-i18n="playNow">العب الآن ↗</span></a>
+        <a class="game-tile" href="https://poki.com/ar/brain" target="_blank" rel="noopener noreferrer"><span class="game-symbol">🧠</span><strong data-i18n="brainGames">ذكاء وتفكير</strong><small data-i18n="brainDesc">اختبر تركيزك ومنطقك</small><span class="game-play" data-i18n="playNow">العب الآن ↗</span></a>
+        <a class="game-tile" href="https://poki.com/ar/2-player" target="_blank" rel="noopener noreferrer"><span class="game-symbol">👥</span><strong data-i18n="twoPlayerGames">ألعاب لشخصين</strong><small data-i18n="twoPlayerDesc">العب مع صديق على نفس الجهاز</small><span class="game-play" data-i18n="playNow">العب الآن ↗</span></a>
+        <a class="game-tile featured-game" href="https://ff.garena.com/" target="_blank" rel="noopener noreferrer"><span class="game-symbol">🔥</span><strong>Free Fire</strong><small data-i18n="ffDesc">الموقع الرسمي للعبة</small><span class="game-play" data-i18n="officialSite">الموقع الرسمي ↗</span></a>
+        <a class="game-tile featured-game" href="https://www.pubgmobile.com/" target="_blank" rel="noopener noreferrer"><span class="game-symbol">🎯</span><strong>PUBG MOBILE</strong><small data-i18n="pubgDesc">الموقع الرسمي للعبة</small><span class="game-play" data-i18n="officialSite">الموقع الرسمي ↗</span></a>
+      </div>
+      <div class="games-foot"><button class="ghost-btn" type="button" data-page="experience" data-i18n="backExperience">العودة للتجربة</button><p data-i18n="externalGamesNote">الألعاب تُفتح على موقعها الأصلي؛ لا يتم تشغيلها داخل صفحة LICH.</p></div>
+    </section>
+
+    <section id="page-digitalWorld" class="page digital-world-page">
+      <div class="section-heading world-heading">
+        <span class="section-kicker">LICH / DIGITAL WORLD</span>
+        <h2 data-i18n="worldTitle">العالم <span class="gradient-text">الرقمي</span></h2>
+        <p data-i18n="worldIntro">بوابتك إلى عالم رقمي — نموذج تفاعلي أولي للاستكشاف.</p>
+      </div>
+      <div class="world-shell">
+        <div class="world-topline"><span>◉ <span data-i18n="starPlaza">ساحة النجوم</span></span><span id="worldCoords">X: 0 · Z: 0</span></div>
+        <canvas id="worldCanvas" aria-label="LICH Digital World 3D preview"></canvas>
+        <div class="world-controls">
+          <div><strong id="worldStatus" data-i18n="worldWelcome">أهلًا بك! استكشف الساحة.</strong><small data-i18n="worldHint">اقترب من البوابة البنفسجية للتفاعل.</small></div>
+          <div class="world-pad" aria-label="Movement controls">
+            <span></span><button data-move="forward" aria-label="Forward">▲</button><span></span>
+            <button data-move="left" aria-label="Left">◀</button><button data-move="back" aria-label="Back">▼</button><button data-move="right" aria-label="Right">▶</button>
+          </div>
+          <div class="world-actions"><button id="worldInteract" class="primary-btn" data-i18n="interact">تفاعل</button><button id="worldReset" class="ghost-btn" data-i18n="resetWorld">إعادة البداية</button></div>
+        </div>
+      </div>
+      <p class="world-note" data-i18n="worldNote">الكمبيوتر: W A S D أو الأسهم. الموبايل: أزرار الاتجاهات. اسحب على المشهد لتدوير الكاميرا. هذه نسخة فردية تجريبية؛ اللعب الجماعي والحسابات قيد التطوير.</p>
+      <div class="subpage-back"><button class="ghost-btn" data-page="experience" data-i18n="backExperience">العودة للتجربة</button></div>
+    </section>
+
+    <section id="page-mind" class="page">
+      <div class="section-heading"><span class="section-kicker">LICH / MIND LAB</span><h2 data-i18n="mindPageTitle">تحديات <span class="gradient-text">العقل</span></h2><p data-i18n="mindPageCopy">اختبر تركيزك وملاحظتك في تحدٍ قصير.</p></div>
+      <div class="challenge-card" id="challengeCard">
+        <div class="challenge-meta"><span id="questionCount">1 / 5</span><span data-i18n="logicTest">اختبار المنطق</span></div>
+        <h3 id="questionText">ما الرقم التالي في السلسلة؟</h3>
+        <div id="answerOptions" class="answer-options"></div>
+        <div id="challengeFeedback" class="challenge-feedback" aria-live="polite"></div>
+        <div class="challenge-footer"><span id="challengeScore" data-i18n="scoreZero">النقاط: 0</span><button id="nextQuestion" class="primary-btn" disabled data-i18n="nextQuestion">السؤال التالي</button></div>
+      </div>
+      <div class="subpage-back"><button class="ghost-btn" data-page="experience" data-i18n="backExperience">العودة للتجربة</button></div>
+    </section>
+
+    <section id="page-ai" class="page">
+      <div class="ai-layout">
+        <div class="ai-intro">
+          <span class="section-kicker">LICH / INTELLIGENCE</span>
+          <h2>LICH <span class="gradient-text">AI</span></h2>
+          <p data-i18n="aiCopy">مساعدك الذكي — اسأل عن أي موضوع، أو استكشف المعلومات العامة المتاحة عن LICH.</p>
+          <div class="ai-status"><span class="pulse-dot"></span><span data-i18n="aiStatus">واجهة المساعد جاهزة للربط</span></div>
+        </div>
+        <div class="chat-panel">
+          <div class="chat-header"><div class="ai-avatar">L</div><div><strong>LICH AI</strong><small data-i18n="assistantLabel">المساعد الذكي</small></div><span class="online-indicator"></span></div>
+          <div id="chatMessages" class="chat-messages">
+            <div class="message assistant-message"><span data-i18n="welcomeAI">مرحبًا! أنا LICH AI. كيف أستطيع مساعدتك؟</span></div>
+          </div>
+          <form id="chatForm" class="chat-form">
+            <input id="chatInput" type="text" autocomplete="off" maxlength="1200" placeholder="اكتب رسالتك هنا..." data-i18n-placeholder="chatPlaceholder" aria-label="Message">
+            <button type="submit" aria-label="Send message">➤</button>
+          </form>
+          <p class="chat-note" data-i18n="chatNote">قد تحتاج هذه الخدمة إلى إعداد خادم الذكاء الاصطناعي قبل استقبال الردود.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-account" class="page">
+      <div class="account-wrap">
+        <div class="account-heading"><span class="section-kicker" data-i18n="accountKicker">مساحتك الخاصة</span><h2 data-i18n="accountTitle">مرحبًا بك في <span class="gradient-text">LICH</span></h2><p data-i18n="accountCopy">سجّل الدخول أو أنشئ حسابًا للمتابعة.</p></div>
+        <div class="auth-card">
+          <div class="auth-tabs"><button class="auth-tab active" data-auth="login" data-i18n="login">تسجيل الدخول</button><button class="auth-tab" data-auth="signup" data-i18n="signup">إنشاء حساب</button></div>
+          <form id="authForm">
+            <label><span data-i18n="email">البريد الإلكتروني</span><input id="authEmail" type="email" required autocomplete="email" placeholder="name@example.com"></label>
+            <label><span data-i18n="password">كلمة المرور</span><input id="authPassword" type="password" required minlength="8" autocomplete="current-password" placeholder="••••••••"></label>
+            <button id="authSubmit" class="primary-btn auth-submit" type="submit" data-i18n="login">تسجيل الدخول</button>
+          </form>
+          <button id="forgotPassword" class="text-button" type="button" data-i18n="forgot">نسيت كلمة المرور؟</button>
+          <div id="authMessage" class="auth-message" role="status"></div>
+          <div id="signedInBox" class="signed-in-box" hidden><p id="signedInText"></p><button id="signOut" class="ghost-btn" type="button" data-i18n="signOut">تسجيل الخروج</button></div>
+          <p class="security-note" data-i18n="securityNote">تتم إدارة كلمات المرور بأمان عبر Supabase Auth، ولا يخزنها هذا الموقع داخل ملفات المتصفح.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© <span id="year"></span> LICH</span><span data-i18n="footerTag">Beyond the limits</span><span class="footer-light"></span></footer>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script>
+    // Navigation safety fallback: keeps page buttons working even if another script fails.
+    (() => {
+      const validPages = new Set(['home','about','vision','experience','games','digitalWorld','mind','ai','account']);
+      function openPage(name) {
+        if (!validPages.has(name)) return;
+        document.querySelectorAll('.page').forEach(page => {
+          page.classList.toggle('active', page.id === `page-${name}`);
+        });
+        document.querySelectorAll('.nav-link').forEach(link => {
+          link.classList.toggle('active', link.dataset.page === name);
+        });
+        document.querySelector('.main-nav')?.classList.remove('open');
+        if (location.hash !== `#${name}`) history.replaceState(null, '', `#${name}`);
+      }
+      document.addEventListener('click', event => {
+        const trigger = event.target.closest('[data-page]');
+        if (trigger) {
+          event.preventDefault();
+          openPage(trigger.dataset.page);
+        }
+        if (event.target.closest('#menuToggle')) {
+          document.querySelector('.main-nav')?.classList.toggle('open');
+        }
+      }, true);
+      const initial = (location.hash || '#home').slice(1);
+      openPage(validPages.has(initial) ? initial : 'home');
+    })();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+  <script type="module" src="digital-world.js"></script>
+  <script src="mind-challenge.js"></script>
+</body>
+</html>
